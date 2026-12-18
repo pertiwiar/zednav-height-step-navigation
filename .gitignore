@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.csv
+*.svo
+*.svo2
+.pytest_cache/

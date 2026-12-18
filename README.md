@@ -75,3 +75,7 @@ python3 -m pytest tests/
 ## Penulis
 
 Dibuat oleh **Pertiwi Susliani Arnoldus** ([@pertiwiar](https://github.com/pertiwiar)).
+
+## Lisensi
+
+MIT. Lihat berkas [LICENSE](LICENSE).
